@@ -1,0 +1,11 @@
+﻿# OS & Office temp files
+Thumbs.db
+.DS_Store
+Desktop.ini
+~$*.docx
+~$*.pptx
+
+# MATLAB / Simulink artifacts
+slprj/
+*.autosave
+*.asv
