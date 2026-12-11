@@ -2,7 +2,7 @@
 
 This repository contains the MATLAB/Simulink models, Sugeno Fuzzy Inference System (`.fis`) files, and full project report for an **Adaptive Neuro-Fuzzy Inference System (ANFIS) based Direct Torque Control (DTC)** strategy for a **Permanent Magnet Synchronous Motor (PMSM)** drive.
 
-> **Internship Project** — Carried out at **Research Centre Imarat (RCI), DRDO**, Hyderabad, under the guidance of **Mr. Laxman** (Scientist 'E'), by **Macharla Nithya Vardhan** (Department of Electrical Engineering, University College of Engineering (A), Osmania University, Hyderabad).
+> **Internship Project** — Carried out at **Research Centre Imarat (RCI), DRDO**, Hyderabad, under the guidance of **Mr. Laxman** (Scientist 'E'), by **Nithyavardhan** (Department of Electrical Engineering, University College of Engineering (A), Osmania University, Hyderabad).
 
 ---
 
